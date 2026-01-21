@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Color & Font Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="1">
+        <div class="main">
+
+            <h1 style="font-size: 30px; color: red; padding: 10px;"> Color & Font Picker </h1>
+
+            <div id="container">
+                <h4 contenteditable="true" id="head">Type Your Quote Here </h4>
+
+                <div style="display: flex; flex-direction: column;row-gap: 30px;">
+
+                    <div>
+                        <h3>Choose Your Text Color</h3>
+                        <button style="background-color: red;" onclick="changetextcolor('red')"></button>
+                        <button style="background-color:green;" onclick="changetextcolor('green')"></button>
+                        <button style="background-color:yellow;" onclick="changetextcolor('yellow')"></button>
+                        <button style="background-color:pink;" onclick="changetextcolor('pink')"></button>
+                        <button style="background-color:orange;" onclick="changetextcolor('orange')"></button>
+                        <button style="background-color:blue;" onclick="changetextcolor('blue')"></button>
+                        <button style="background-color:skyblue;" onclick="changetextcolor('skyblue')"></button>
+                        <button style="background-color:purple;" onclick="changetextcolor('purple')"></button>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>Choose Background Color</h3>
+
+                        <button style="background-color: red;" onclick="changebackgroundcolor('red')"></button>
+                        <button style="background-color:green;" onclick="changebackgroundcolor('green')"></button>
+                        <button style="background-color:yellow;" onclick="changebackgroundcolor('yellow')"></button>
+                        <button style="background-color:pink;" onclick="changebackgroundcolor('pink')"></button>
+                        <button style="background-color:orange;" onclick="changebackgroundcolor('orange')"></button>
+                        <button style="background-color:blue;" onclick="changebackgroundcolor('blue')"></button>
+                        <button style="background-color:skyblue;" onclick="changebackgroundcolor('skyblue')"></button>
+                        <button style="background-color:purple;" onclick="changebackgroundcolor('purple')"></button>
+
+                    </div>
+
+                    <div>
+                        <h3>Choose Your Font</h3>
+                        <br>
+                        <span style="font-family: Verdana;" onclick="changefont('Verdana')">Hello!</span>
+                        <span style="font-family: cursive;" onclick="changefont('cursive')">Hello!</span>
+                        <span style="font-family: Arial;" onclick="changefont('Arial')">Hello!</span>
+                        <span style="font-family: Impact;" onclick="changefont('Impact')">Hello!</span>
+                        <span style="font-family: Helvetica;" onclick="changefont('Helvetica')">Hello!</span>
+                        <span style="font-family: lucida Sans;" onclick="changefont('lucida Sans')">Hello!</span>
+                        <span style="font-family: monospace;" onclick="changefont('monospace')">Hello!</span>
+                        <span style="font-family: 'Times New Roman';"
+                            onclick="changefont('Times new Roman')">Hello!</span>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
